@@ -1,7 +1,7 @@
 <div align="center">
 <img src="https://raw.githubusercontent.com/elnovarix/.github/main/assets/elnovarix-org.png" width="112" alt="Elnovarix">
 <h1>Elnovarix</h1>
-<p>An experimental language with a self-compiling seed and a native Windows x64 backend.</p>
+<p>An experimental language with a self-compiling seed and native Windows and Linux x86-64 backends.</p>
 <p><a href="https://github.com/elnovarix/elnovarix#readme">Get started</a> · <a href="https://github.com/elnovarix/elnovarix/blob/main/docs/specification/0.1.md">Language reference</a> · <a href="https://github.com/elnovarix/elnovarix/blob/main/docs/status.md">Roadmap</a></p>
 </div>
 
@@ -19,7 +19,7 @@ fn main() {
 }
 ```
 
-This program writes `OK`. Try the [Windows quickstart](https://github.com/elnovarix/elnovarix#readme) or inspect the [annotated machine code](https://github.com/elnovarix/elnovarix/blob/main/bootstrap/instructions.txt).
+This program writes `OK`. Try the [quickstart](https://github.com/elnovarix/elnovarix#readme) or inspect the [annotated machine code](https://github.com/elnovarix/elnovarix/blob/main/bootstrap/instructions.txt).
 
 ## Projects
 
@@ -31,7 +31,7 @@ This program writes `OK`. Try the [Windows quickstart](https://github.com/elnova
 | [setup-elnovarix](https://github.com/elnovarix/setup-elnovarix) | Reproducible toolchain setup for Windows runners |
 | [rfcs](https://github.com/elnovarix/rfcs) | Design proposals and alternatives |
 
-The current development build targets trusted programs. Other platforms, a general standard library and a stable ABI are future work.
+The current development build targets trusted programs. The general standard library and a stable ABI are future work.
 
 <details><summary>Planned ecosystem</summary>
 <img src="https://raw.githubusercontent.com/elnovarix/.github/main/assets/ecosystem.svg" alt="Proposed Elnovarix ecosystem">
