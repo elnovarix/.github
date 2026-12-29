@@ -28,10 +28,10 @@ This program writes `OK`. Try the [quickstart](https://github.com/elnovarix/elno
 | [elnovarix](https://github.com/elnovarix/elnovarix) | Compiler, runtime, specification and conformance tests |
 | [examples](https://github.com/elnovarix/examples) | Programs with executable output checks |
 | [vscode-elnovarix](https://github.com/elnovarix/vscode-elnovarix) | Language support for Visual Studio Code |
-| [setup-elnovarix](https://github.com/elnovarix/setup-elnovarix) | Reproducible toolchain setup for Windows runners |
+| [setup-elnovarix](https://github.com/elnovarix/setup-elnovarix) | Reproducible toolchain setup for Windows and Linux runners |
 | [rfcs](https://github.com/elnovarix/rfcs) | Design proposals and alternatives |
 
-The current development build targets trusted programs. The general standard library and a stable ABI are future work.
+The current development build targets trusted programs. The Windows package driver resolves local modules offline. The general standard library and a stable ABI are future work.
 
 <details><summary>Planned ecosystem</summary>
 <img src="https://raw.githubusercontent.com/elnovarix/.github/main/assets/ecosystem.svg" alt="Proposed Elnovarix ecosystem">
